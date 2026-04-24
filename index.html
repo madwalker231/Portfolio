@@ -9,146 +9,207 @@
 </head>
 
 <body>
-    <header>
-        <h1 id="home">Hello there, I'm Jon</h1>
-    </header>
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about-me">About me</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="">Resume</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-    <main>
-        <section>
-            <article>
-                <h3 id="about-me">About me</h3>
-                <figure>
-                    <img src="assets/DrivingTheTug.jpg" alt="">
-                </figure>
-                <p>Paragraph about me!</p>
-            </article>
-            <article>
-                <h3 id="skills">Skills</h3>
-                <h4>Languages</h4>
-                <ul>
-                    <li>Java</li>
-                    <li>C#</li>
-                    <li>Python</li>
-                    <li>C++</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>TypeScript</li>
-                </ul>
-                <h4>Frontend</h4>
-                <ul>
-                    <li>Angular</li>
-                    <li>React.js</li>
-                    <li>bootstrap</li>
-                    <li>.NET</li>
-                    <h4>Backend</h4>
-                    <li>Spring Boot</li>
-                    <li>Maven</li>
-                    <li>Node.js</li>
-                </ul>
-                <h4>Databases</h4>
-                <ul>
-                    <li>SQL</li>
-                    <li>PostgreSQL</li>
-                    <li>Firebase</li>
-                    <li>Mongo</li>
-                </ul>
-                <h4>Tools</h4>
-                <ul>
-                    <li>VS Code</li>
-                    <li>GitHub</li>
-                    <li>Mackito</li>
-                    <li>JUnit</li>
-                    <li>Docker</li>
-                    <li>Kubernetes</li>
-                </ul>
-            </article>
-            <article>
-                <h3 id="projects">Projects</h3>
-                <h5>Project 1</h5>
-                <a href="">Read more</a>
-                <p>Tech Stack</p>
-                <ul>
-                    <li>Language</li>
-                    <li>Framework</li>
-                    <li>Database</li>
-                </ul>
-                <p>Project Summary</p>
-                <h5>Project 2</h5>
-                <a href="">Read more</a>
-                <p>Tech Stack</p>
-                <ul>
-                    <li>Language</li>
-                    <li>Framework</li>
-                    <li>Database</li>
-                </ul>
-                <p>Project Summary</p>
-                <h5>Project 3</h5>
-                <a href="">Read more</a>
-                <p>Tech Stack</p>
-                <ul>
-                    <li>Language</li>
-                    <li>Framework</li>
-                    <li>Database</li>
-                </ul>
-                <p>Project Summary</p>
-            </article>
-            <article>
-                <h3 id="experience">My Experience</h3>
-                <h4>Professional</h4>
-                <h5>SkillStorm</h5>
-                <p>Technology Engineering Consultant</p>
-                <p>January 2026 - April 2026</p>
-                <ul>
-                    <li>Bullet point 1</li>
-                    <li>Bullet point 2</li>
-                    <li>Bullet point 3</li>
-                </ul>
-                <h5>Dallas Mavericks</h5>
-                <p>Software Development Intern</p>
-                <p>October 2024 - August 2025</p>
-                <ul>
-                    <li>Bullet point 1</li>
-                    <li>Bullet point 2</li>
-                    <li>Bullet point 3</li>
-                </ul>
-                <h5>US Navy</h5>
-                <p>Petty Officer First Class</p>
-                <p>March 2015 - March 2023</p>
-                <ul>
-                    <li>Bullet point 1</li>
-                    <li>Bullet point 2</li>
-                    <li>Bullet point 3</li>
-                </ul>
-                <h4>Education</h4>
-                <h5>Masters of Science of Computer Science</h5>
-                <p>Full Sail University</p>
-                <p>September 2024 - October 2024</p>
-                <p>Awards: Valedictorian</p>
-                <h5>Bachelors of Science of Computer Science</h5>
-                <p>April 2022 - September 2024</p>
-                <p>Awards: Valedictorian, Advanced Achievement Award, Course Director Award</p>
-            </article>
-        </section>
-    </main>
-    <footer>
-        <section id="contact">
-            <p>Email: m.j.walker9113@gmail.com</p>
-            <p>Phone: 505-249-0748</p>
-            <p>LinkedIn</p>
-            <p>GitHub</p>
-        </section>
-    </footer>
+    <div class="p-3 mb-2 bg-dark-subtle text-dark-emphasis">
+        <header>
+            <h1 id="home"></h1>
+        </header>
+        <nav class="navbar bg-success border-bottom border-body sticky-top justify-content-center" style="margin-left: 45px; margin-right: 45px;">
+            <span class="navbar-text">Hello there, I'm Jon</span>
+            <ul class="nav nav-underline">
+                <li class="nav-item">
+                    <a class="nav-link home text-dark" style="font-weight: bolder;" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link about-me text-dark" style="font-weight: bolder;" href="#about-me">About me</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link skills text-dark" style="font-weight: bolder;" href="#skills">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link projects text-dark" style="font-weight: bolder;" href="#projects">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link experience text-dark" style="font-weight: bolder;" href="#experience">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark" style="font-weight: bolder;" href="">Resume</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link contact text-dark" style="font-weight: bolder;" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="container p-3 mb-2 bg-success-subtle text-success-emphasis">
+            <main>
+                <section>
+                    <article>
+                        <h2 id="about-me">About me</h2>
+                        <figure class="figure m-5" >
+                            <img class="figure-img img-fluid rounded" src="assets/DrivingTheTug.jpg" alt="" style="width: 300px; height: 300px;">
+                        </figure>
+                        <p>Paragraph about me!</p>
+                    </article>
+                    <div class="text-center">
+                        <article>
+                            <h2 id="skills">Skills</h2>
+                            <div class="row">
+                                <div class="col-12 col-md-4">
+                                    <h3>Languages</h3>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5 style="padding-left: 70px;"><span class="badge text-bg-secondary">Java</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">C#</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">Python</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">C++</span></h5>
+                                    </ul>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5 style="padding-left: 30px;"><span class="badge text-bg-secondary">JavaScript</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">HTML</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">CSS</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">TypeScript</span></h5>
+                                    </ul>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <h3>Frontend</h3>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5 style="padding-left: 120px;"><span class="badge text-bg-secondary">Angular</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">React.js</span></h5>
+                                    </ul>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5 style="padding-left: 120px;"><span class="badge text-bg-secondary">Bootstrap</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">.NET</span></h5>
+                                    </ul>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <h3>Backend</h3>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5 style="padding-left: 50px;"><span class="badge text-bg-secondary">Spring Boot</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">Maven</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">Node.js</span></h5>
+                                    </ul>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5 style="padding-left: 75px;"><span class="badge text-bg-secondary">REST API</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">Event-Driven API</span></h5>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col" style="border: solid 2px black; border-radius: 10px;">
+                                    <h3>Databases</h3>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5 style="padding-left: 230px;"><span class="badge text-bg-secondary">SQL</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">PostgreSQL</span></h5>
+                                    </ul>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5 style="padding-left: 230px;"><span class="badge text-bg-secondary">Firebase</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">Mongo</span></h5>
+                                    </ul>
+                                </div>
+                                <div class="col" style="border: solid 2px black; border-radius: 10px;">
+                                    <h3>Tools</h3>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5><span class="badge text-bg-secondary">VS Code</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">GitHub</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">Mackito</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">JUnit</span></h5>
+                                    </ul>
+                                    <ul class="list-group list-group-horizontal">
+                                        <h5><span class="badge text-bg-secondary">Azure</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">Docker</span></h5>
+                                        <h5 style="padding-left: 20px;"><span class="badge text-bg-secondary">Kubernetes</span></h5>
+                                    </ul>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="text-center">
+                        <article>
+                            <h3 id="projects">Projects</h3>
+                            <div class="row justify-content-center">
+                                <div class="card col-12 col-md-4">
+                                    <img src="assets/placeholder image.jpg" alt="" class="card-img-top">
+                                    <div class="card-body">
+                                        <h5>Project 1</h5>
+                                        <span class="badge rounded-pill bg-info text-dark">Java</span>
+                                        <span class="badge rounded-pill bg-info text-dark">SQL</span>
+                                        <p>Project Summary</p>
+                                        <a href="journal/solitaire.html" class="btn-primary">
+                                            <button type="button" class="btn btn-secondary">Development Log</button>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-4">
+                                    <img src="assets/placeholder image.jpg" alt="">
+                                    <div class="card-body">
+                                        <h5>Project 2</h5>
+                                        <p>Tech Stack</p>
+                                        <p>Project Summary</p>
+                                        <a href="" class="btn-primary">
+                                            <button type="button" class="btn btn-secondary">Development Log</button>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="card col-12 col-md-4">
+                                    <img src="assets/placeholder image.jpg" alt="">
+                                    <div class="card-body">
+                                        <h5>Project 3</h5>
+                                        <p>Tech Stack</p>
+                                        <p>Project Summary</p>
+                                        <a href="" class="btn-primary">
+                                            <button type="button" class="btn btn-secondary">Development Log</button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <article>
+                        <h3 id="experience">My Experience</h3>
+                        <h4>Professional</h4>
+                        <h5>SkillStorm</h5>
+                        <p>Technology Engineering Consultant</p>
+                        <p>January 2026 - April 2026</p>
+                        <ul>
+                            <li>Bullet point 1</li>
+                            <li>Bullet point 2</li>
+                            <li>Bullet point 3</li>
+                        </ul>
+                        <h5>Dallas Mavericks</h5>
+                        <p>Software Development Intern</p>
+                        <p>October 2024 - August 2025</p>
+                        <ul>
+                            <li>Bullet point 1</li>
+                            <li>Bullet point 2</li>
+                            <li>Bullet point 3</li>
+                        </ul>
+                        <h5>US Navy</h5>
+                        <p>Petty Officer First Class</p>
+                        <p>March 2015 - March 2023</p>
+                        <ul>
+                            <li>Bullet point 1</li>
+                            <li>Bullet point 2</li>
+                            <li>Bullet point 3</li>
+                        </ul>
+                        <h4>Education</h4>
+                        <h5>Masters of Science of Computer Science</h5>
+                        <p>Full Sail University</p>
+                        <p>September 2024 - October 2024</p>
+                        <p>Awards: Valedictorian</p>
+                        <h5>Bachelors of Science of Computer Science</h5>
+                        <p>April 2022 - September 2024</p>
+                        <p>Awards: Valedictorian, Advanced Achievement Award, Course Director Award</p>
+                    </article>
+                </section>
+            </main>
+        </div>
+        <footer>
+            <section id="contact">
+                <p>Email: m.j.walker9113@gmail.com</p>
+                <p>Phone: 505-249-0748</p>
+                <p>LinkedIn</p>
+                <p>GitHub</p>
+            </section>
+        </footer>
+    </div>
 </body>
 
 </html>
